@@ -223,7 +223,7 @@ body {
 }
 
 .overlay-bg {
-  background-image: url("/assets/images/overlay.avif");
+  background-image: url("assets/images/overlay.avif");
   background-size: 200px 200px;
   background-position: 0 0;
   pointer-events: none;
