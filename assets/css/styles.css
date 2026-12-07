@@ -223,7 +223,7 @@ body {
 }
 
 .overlay-bg {
-  background-image: url("assets/images/overlay.avif");
+  background-image: url("../images/overlay.avif");
   background-size: 200px 200px;
   background-position: 0 0;
   pointer-events: none;
@@ -245,12 +245,12 @@ body::after {
 }
 
 body::before {
-  translate: calc(-50% - 190px);
+  translate: calc(-50% - 160px);
 }
 
 body::after {
   left: unset;
-  translate: calc(50% + 190px);
+  translate: calc(50% + 160px);
 }
 
 .section-spacing {
