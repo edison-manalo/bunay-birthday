@@ -273,6 +273,7 @@ body::after {
 .f {
   text-align: center;
   height: 100svh;
+  overflow: hidden;
   display: grid;
   place-items: center;
   position: relative;
