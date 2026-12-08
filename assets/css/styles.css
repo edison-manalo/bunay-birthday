@@ -373,6 +373,10 @@ body::after {
   object-fit: cover;
 }
 
+.roll__img--expand {
+  height: 400px;
+}
+
 .img-imp {
   width: 100%;
   height: 480px;
